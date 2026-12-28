@@ -1,0 +1,12 @@
+name: Butcher
+version: 1.0
+main: ru.example.butcher.ButcherPlugin
+author: PluginAuthor
+
+commands:
+  butcherid:
+    description: Получить ID заявки в бутчеры
+  butchergive:
+    description: Получить роль бутчера после одобрения ID
+  chlikloc:
+    description: Узнать координаты Члика
